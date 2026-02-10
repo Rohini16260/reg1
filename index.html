@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <form id="registerForm" class="card">
+
+    <h2>Registration Form</h2>
+
+   
+    <div class="input-group">
+      <label>Full Name</label>
+      <input type="text" id="name">
+      <small id="nameError"></small>
+    </div>
+
+   
+    <div class="input-group">
+      <label>Email</label>
+      <input type="text" id="email">
+      <small id="emailError"></small>
+    </div>
+
+    
+    <div class="input-group">
+      <label>Mobile Number</label>
+      <input type="text" id="mobile">
+      <small id="mobileError"></small>
+    </div>
+
+    
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" id="password">
+    </div>
+
+  
+    <div class="input-group">
+      <label>Confirm Password</label>
+      <input type="password" id="confirmPassword">
+      <small id="passwordError"></small>
+    </div>
+
+   
+    <div class="input-group">
+      <label>Gender</label>
+      <div class="inline">
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+      </div>
+    </div>
+
+    
+    <div class="input-group">
+      <label>Skills</label>
+      <div class="inline">
+        <input type="checkbox" name="skills" value="HTML"> HTML
+        <input type="checkbox" name="skills" value="CSS"> CSS
+        <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+      </div>
+    </div>
+
+    <div class="input-group">
+      <label>Date of Birth</label>
+      <input type="date" id="dob">
+    </div>
+
+   
+    <div class="input-group">
+      <label>Upload Resume (PDF only)</label>
+      <input type="file" id="resume">
+    </div>
+
+ 
+    <div class="input-group">
+      <label>About You</label>
+      <textarea id="about"></textarea>
+    </div>
+
+    <button type="submit">Submit</button>
+    <button type="button" onclick="getUsers()">Get Users</button>
+<button type="button" onclick="removeUsers()">Remove Users</button>
+<button type="button" onclick="clearStorage()">Clear Storage</button>
+
+<button type="button" id="bgBtn">Change Background</button>
+
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
